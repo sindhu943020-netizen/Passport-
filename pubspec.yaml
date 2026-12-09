@@ -1,0 +1,31 @@
+name: passport_pro_ke
+description: PassportPro KE — Offline Studio-Quality Passport Photo & 300 DPI A4 Print App.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^9.0.0
+  image_picker: ^1.2.4
+  google_mlkit_face_detection: ^1.0.3
+  google_mlkit_subject_segmentation: ^0.3.2
+  image: ^4.13.1
+  gal: ^3.0.1
+  pdf: ^3.13.0
+  printing: ^5.15.0
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
